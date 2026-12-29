@@ -1,0 +1,306 @@
+{
+    "proje": "Dijital Masal Sandığım",
+    "toplam_masal": 8,
+    "toplam_kelime": 1353,
+    "farkli_kelime": 831,
+    "en_cok_kullanilanlar": [
+        {
+            "kelime": "genç",
+            "sayi": 28
+        },
+        {
+            "kelime": "kız",
+            "sayi": 14
+        },
+        {
+            "kelime": "küçük",
+            "sayi": 10
+        },
+        {
+            "kelime": "ona",
+            "sayi": 10
+        },
+        {
+            "kelime": "yardım",
+            "sayi": 9
+        },
+        {
+            "kelime": "ortaya",
+            "sayi": 9
+        },
+        {
+            "kelime": "olağanüstü",
+            "sayi": 9
+        },
+        {
+            "kelime": "vermiş",
+            "sayi": 9
+        },
+        {
+            "kelime": "istemiş",
+            "sayi": 9
+        },
+        {
+            "kelime": "adam",
+            "sayi": 9
+        },
+        {
+            "kelime": "yeni",
+            "sayi": 8
+        },
+        {
+            "kelime": "masal",
+            "sayi": 8
+        },
+        {
+            "kelime": "mehmet",
+            "sayi": 8
+        },
+        {
+            "kelime": "yeniden",
+            "sayi": 7
+        },
+        {
+            "kelime": "padişahın",
+            "sayi": 7
+        },
+        {
+            "kelime": "padişah",
+            "sayi": 6
+        },
+        {
+            "kelime": "çıkmış",
+            "sayi": 6
+        },
+        {
+            "kelime": "şehzade",
+            "sayi": 6
+        },
+        {
+            "kelime": "sonunda",
+            "sayi": 6
+        },
+        {
+            "kelime": "rüzg",
+            "sayi": 6
+        }
+    ],
+    "masallar": [
+        {
+            "baslik": "Gül Güzeli",
+            "kelime_sayisi": 181,
+            "farkli_kelime_sayisi": 153,
+            "anahtar_kelimeler": [
+                {
+                    "kelime": "güzeli",
+                    "skor": 0.3528
+                },
+                {
+                    "kelime": "gül",
+                    "skor": 0.3528
+                },
+                {
+                    "kelime": "onunla",
+                    "skor": 0.1774
+                },
+                {
+                    "kelime": "bağlantılı",
+                    "skor": 0.1411
+                },
+                {
+                    "kelime": "saraydan",
+                    "skor": 0.1411
+                }
+            ]
+        },
+        {
+            "baslik": "Yarım Akıllı Mehmet",
+            "kelime_sayisi": 170,
+            "farkli_kelime_sayisi": 146,
+            "anahtar_kelimeler": [
+                {
+                    "kelime": "mehmet",
+                    "skor": 0.5288
+                },
+                {
+                    "kelime": "ahıra",
+                    "skor": 0.1983
+                },
+                {
+                    "kelime": "ağacın",
+                    "skor": 0.1322
+                },
+                {
+                    "kelime": "sihirli",
+                    "skor": 0.1322
+                },
+                {
+                    "kelime": "çoğu",
+                    "skor": 0.1322
+                }
+            ]
+        },
+        {
+            "baslik": "Altın Saçlı Kardeşler",
+            "kelime_sayisi": 173,
+            "farkli_kelime_sayisi": 144,
+            "anahtar_kelimeler": [
+                {
+                    "kelime": "altın",
+                    "skor": 0.2191
+                },
+                {
+                    "kelime": "saçlı",
+                    "skor": 0.2191
+                },
+                {
+                    "kelime": "kardeş",
+                    "skor": 0.2191
+                },
+                {
+                    "kelime": "küçük",
+                    "skor": 0.2049
+                },
+                {
+                    "kelime": "kız",
+                    "skor": 0.1852
+                }
+            ]
+        },
+        {
+            "baslik": "At-Cin ile Cadı",
+            "kelime_sayisi": 151,
+            "farkli_kelime_sayisi": 134,
+            "anahtar_kelimeler": [
+                {
+                    "kelime": "cadı",
+                    "skor": 0.2531
+                },
+                {
+                    "kelime": "oğlunun",
+                    "skor": 0.2531
+                },
+                {
+                    "kelime": "genç",
+                    "skor": 0.1686
+                },
+                {
+                    "kelime": "yardım",
+                    "skor": 0.142
+                },
+                {
+                    "kelime": "kocası",
+                    "skor": 0.1414
+                }
+            ]
+        },
+        {
+            "baslik": "Kül Oğlan",
+            "kelime_sayisi": 155,
+            "farkli_kelime_sayisi": 138,
+            "anahtar_kelimeler": [
+                {
+                    "kelime": "kül",
+                    "skor": 0.317
+                },
+                {
+                    "kelime": "oğlan",
+                    "skor": 0.317
+                },
+                {
+                    "kelime": "gelen",
+                    "skor": 0.1585
+                },
+                {
+                    "kelime": "kararlılığını",
+                    "skor": 0.1585
+                },
+                {
+                    "kelime": "kızlarının",
+                    "skor": 0.1585
+                }
+            ]
+        },
+        {
+            "baslik": "Bir Parça Ciğer İçin",
+            "kelime_sayisi": 173,
+            "farkli_kelime_sayisi": 141,
+            "anahtar_kelimeler": [
+                {
+                    "kelime": "kız",
+                    "skor": 0.3057
+                },
+                {
+                    "kelime": "arpa",
+                    "skor": 0.2066
+                },
+                {
+                    "kelime": "tütsü",
+                    "skor": 0.2066
+                },
+                {
+                    "kelime": "leylek",
+                    "skor": 0.2066
+                },
+                {
+                    "kelime": "geri",
+                    "skor": 0.2066
+                }
+            ]
+        },
+        {
+            "baslik": "Rüzgâr İblisi",
+            "kelime_sayisi": 154,
+            "farkli_kelime_sayisi": 126,
+            "anahtar_kelimeler": [
+                {
+                    "kelime": "blisi",
+                    "skor": 0.3633
+                },
+                {
+                    "kelime": "rüzg",
+                    "skor": 0.3045
+                },
+                {
+                    "kelime": "şehzade",
+                    "skor": 0.2436
+                },
+                {
+                    "kelime": "blis",
+                    "skor": 0.218
+                },
+                {
+                    "kelime": "nin",
+                    "skor": 0.1827
+                }
+            ]
+        },
+        {
+            "baslik": "Karga Peri",
+            "kelime_sayisi": 196,
+            "farkli_kelime_sayisi": 153,
+            "anahtar_kelimeler": [
+                {
+                    "kelime": "genç",
+                    "skor": 0.3829
+                },
+                {
+                    "kelime": "karga",
+                    "skor": 0.3193
+                },
+                {
+                    "kelime": "adam",
+                    "skor": 0.2024
+                },
+                {
+                    "kelime": "kuşu",
+                    "skor": 0.1916
+                },
+                {
+                    "kelime": "adamın",
+                    "skor": 0.1847
+                }
+            ]
+        }
+    ]
+}
